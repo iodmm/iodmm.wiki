@@ -91,3 +91,12 @@ Estos son los otros temas del certificado profesional **Introducción a la progr
 ### Licencias
 
 Los materiales docentes, bibliografía, imágenes y música que aparecen en este MOOC han sido citados, enlazados o incluidos en el curso conforme a lo dispuesto en la legislación española sobre propiedad intelectual (Real Decreto Legislativo 1/1996, de 12 de abril, por el que se aprueba el texto refundido de la Ley de Propiedad Intelectual)".
+
+## ¡Preséntate!
+
+Te animamos a que nos hables sobre ti y sobre los motivos por los que te has inscrito en este curso: ¿primera vez programando?, ¿conoces algún otro lenguaje?, ¿por qué C?
+
+El propósito de esta actividad es establecer un primer contacto con los foros, pues también los encontrarás a lo largo de este curso, pero sobre todo con tus compañeros, pues esperamos que hagáis este viaje juntos y os ayudéis unos a otros. Recuerda:
+
+> "Si quieres ir rápido, camina solo; si quieres llegar lejos, ve acompañado". 
+Proverbio africano
