@@ -1,6 +1,6 @@
 ## **UAMx ProgC01**
 
-***Introducción a la programación en C: Tipos de datos y estructuras
+**Introducción a la programación en C: Tipos de datos y estructuras
 
 ### Entorno de programación
 
