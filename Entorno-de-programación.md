@@ -44,3 +44,18 @@ También puedes ir guardando en tu ordenador el código que escribas descargánd
 archivo desde este botón.
 Asimismo, puedes trabajar con varios programas a la vez añadiendo nuevos ficheros con este botón.
 Fin de la transcripción. Saltar al inicio
+
+Compilar programa
+
+¡Ahora te toca a ti! Sigue los pasos del vídeo anterior para compilar el programa que hemos utilizado como ejemplo:
+
+~~~
+#incluede <stdio.h>
+
+int main()
+{
+    printf("¡Hola, mundo!");
+    return 0;
+}
+~~~
+
