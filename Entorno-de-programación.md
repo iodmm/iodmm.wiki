@@ -61,3 +61,23 @@ int main()
 Resultado : ¡Hola, mundo!
 ~~~
 
+## Edición, compilación y enlazado de un programa
+
+En el siguiente vídeo encontrarás una breve explicación sobre el proceso de edición, compilación y enlazado de un programa.
+
+Inicio de la transcripción. Saltar al final.
+En este curso vamos a escribir programas en el lenguaje de programación C. C es un lenguaje
+de alto nivel cuyas instrucciones se parecen al inglés. Sin embargo, el ordenador no habla
+C y para que pueda ejecutar instrucciones C es necesario traducirlas previamente mediante
+un traductor denominado compilador. Un entorno de programación es una aplicación
+informática que contiene, entre otras herramientas, un compilador.
+El entorno nos va a permitir, en primer lugar, editar programas; es decir, escribir instrucciones en C.
+Los archivos con las instrucciones en C deben tener la extensión .c y se denominan
+archivos fuente. Pero también encontramos otros tipos de archivo como los de cabecera,
+con extensión .h. En segundo lugar, el entorno nos va a permitir
+compilar los programas, es decir, traducir los archivos fuente en C a instrucciones que
+sí entiende la máquina. El resultado de la compilación es un archivo denominado objeto,
+que tiene la extensión .o o .obj, dependiendo del entorno de programación.
+En tercer lugar, el entorno nos permite enlazar los programas. Hasta el programa más elemental
+de C está repartido en varios objetos que es necesario combinar para crear un ejecutable,
+con extensión .exe. Este archivo será el que nos permitirá poner en marcha nuestro programa.
