@@ -44,3 +44,50 @@ Por último, únicamente si estás en el itinerario de vertificado verificado, e
 
 Cualquier duda que tengas, ¡escribe en el foro! Y recuerda: revisa si alguien ha hecho ya esa misma pregunta.
 
+## Guía docente
+
+### Objetivos
+
+En este curso aprenderás:
+
+- Escribir información en la pantalla del ordenador.
+- Leer información del teclado y guardarla en una variable.
+- Utilizar los operadores básicos.
+- Declarar variables de tipos básicos como **int**, **float** y **char**.
+- Trabajar con caracteres a través de su código ASCII.
+- Distinguir una macro de una variable.
+- Declarar tablas de tipos básicos, **cadenas** y **estructuras**.
+- Acceder a los elementos de una tabla unidimensional y bidimensional.
+- Acceder a los miembros de una variable estructurada.
+- Acceder a los miembros de tablas de estructuras.
+- Acceder a los miembros de una variable de un tipo estructurado anidado.
+
+## Vista previa del curso
+
+Estos son los temas en los que está estructurado el curso:
+
+- Lectura y escritura de información
+- Tipos de datos y operadores básicos
+- Tablas y cadenas
+- Estructuras
+
+## Método de evaluación y certificado
+
+Si estás en el itinerario de certificado verificado, encontrarás 3 pruebas de evaluación que formarán parte de tu nota final:
+
+- Prácticas tema 2: 40%
+- Prácticas tema 3: 40%
+- Práctica tema 4: 20%
+
+Será necesario superar un 50% del curso para poder obtener el certificado verificado, en caso de que lo hayas solicitado.
+
+## Otros contenidos del programa
+
+Estos son los otros temas del certificado profesional **Introducción a la programación en C**:
+
+- Instrucciones de control y ficheros de texto: condicionales, el bucle while y do-while, el bucle for y bucles anidados y archivos de texto.
+- Funciones y punteros: funciones, punteros, paso de tablas, cadenas y estructuras como argumentos y reserva dinámica de memoria.
+
+## Licencias
+
+Los materiales docentes, bibliografía, imágenes y música que aparecen en este MOOC han sido citados, enlazados o incluidos en el curso conforme a lo dispuesto en la legislación española sobre propiedad intelectual (Real Decreto Legislativo 1/1996, de 12 de abril, por el que se aprueba el texto refundido de la Ley de Propiedad Intelectual)".
