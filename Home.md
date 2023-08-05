@@ -1,3 +1,5 @@
-Bienvenidos,
+# **UAMx ProgC01**
 
-Wiki personal.
+## Introducción a la programación en C: Tipos de datos y estructuras
+
+Plataforma Edx
