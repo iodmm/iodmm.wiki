@@ -100,3 +100,69 @@ El propósito de esta actividad es establecer un primer contacto con los foros, 
 
 > "Si quieres ir rápido, camina solo; si quieres llegar lejos, ve acompañado". 
 Proverbio africano
+
+## Introducción a la programación en C
+
+Este curso forma parte de un **programa de certificación profesional** llamado Introducción a la programación en C.
+
+Si te interesa adquirir todos los conocimientos introductorios necesarios para conocer este lenguaje, te animamos a que realices los tres que lo conforman:
+
+- Tipos de datos y estructuras, este curso.
+- Instrucciones de control y ficheros de texto, el siguiente curso del programa.
+- Funciones y punteros, el último curso del programa.
+
+Para poder optar al certificado profesional será necesario que realices los tres cursos en su modalidad "Certificado verificado", que tiene un coste asociado. Asimismo, será necesario superar cada uno de ellos obteniendo al menos un 50% como nota.
+
+Si te interesa obtener el certificado profesional del programa, este se abona desde la página de dicho certificado. A este certificado se le ha aplicado un descuento, por lo que sale más económico que si se compran los certificados verificados de cada curso por separado. Te recomendamos que esperes a solicitarlo hasta que hayas aprobado los 3 cursos.
+
+## Sobre la plataforma
+
+Antes de comenzar el curso queremos presentarte varios aspectos que debes tener en consideración:
+
+### Actividades
+
+En el curso encontrarás varias actividades. Algunos son tipo test, donde tendrás que elegir una respuesta o varias. Cuando solo haya una respuesta correcta, el icono de selección será en forma de círculo. Cuando haya varias respuestas correctas, será un cuadrado.
+
+Tras contestarlas, te aparecerá un botón "Ver respuesta", que podrás pulsar para conocer la solución a la pregunta.
+
+### Presentaciones interactivas
+
+A lo largo del curso encontrarás presentaciones interactivas que complementarán tu aprendizaje. Ten en cuenta que estas presentaciones incluyen más información de la que aparece a simple vista, por lo que tendrás que pulsar el icono de la mano (en la esquina superior derecha de la presentación) para conocer cuáles son esos elementos interactivos.
+
+### Foros
+
+Ten en cuenta que este curso es a tu propio ritmo, por lo que el equipo docente no estará pendiente de los foros, ¡pero sí tus compañeros! Así que echa un vistazo a sus comentarios porque seguro que compartiréis dudas; pero, recuerda: antes de plantearla, revisa si alguien ha hecho ya esa misma pregunta. Te animamos a proponer reflexiones con los demás estudiantes.
+
+En caso de que tengas problemas técnicos, haz clic en la pestaña "Ayuda" (arriba a la derecha, junto a tu nombre) para mandar un mensaje a edX Student Support.
+
+### Fechas en formato UTC
+
+Recuerda que, por defecto, todas las fechas están bajo el estándar UTC. Puedes cambiar la hora a tu zona horaria siguiendo los siguientes pasos:
+
+1. Dirígete a tu perfil, en la esquina superior derecha, y haz clic en 'Cuenta':
+
+2. En la pestaña Información básica de la cuenta, busca "Zona horaria" y selecciona la que se corresponda con tu ubicación:
+
+Tras realizar estos pasos te aparecerán las fechas de las actividades límite según tu zona horaria.
+
+### Tu perfil
+
+Considera completar los datos de tu perfil (año de nacimiento, formación, etc.) desde tu cuenta, en la esquina superior derecha (haz clic en Cuenta).
+
+### Idioma
+
+Si ves que algunas palabras están en inglés, seguramente se deba a que tu cuenta está configurada en ese idioma. Esto también se cambia desde tu cuenta, en la esquina superior derecha (haz clic en Cuenta).
+
+### Notas
+
+En el curso tienes a tu disponibilidad la funcionalidad notas, que te permite hacer anotaciones en los textos y acceder a ellas de forma directa.
+
+Al seleccionar el texto del curso que te interese añadir como nota aparecerá el icono de un lápiz.   Icono anotaciones
+
+Podrás encontrar todas en la pestaña "Notas", desde la cual tendrás acceso directo a los textos originales.
+
+### Marcadores
+
+Asimismo, también puedes marcar las unidades que te hayan interesado especialmente para volver a ellas en un futuro de forma rápida. Esto se hace desde el botón bajo el título "Marcar esta página".
+
+Y encontrarás todas acumuladas en el apartado Marcadores de la página principal del curso.
