@@ -1,3 +1,14 @@
-# ADVANCED OPERATIONS ON ARRAYS AND POINTERS, MEMORY MANAGEMENT, AND THE BASICS OF FUNCTIONS.
+# **ADVANCED OPERATIONS ON ARRAYS AND POINTERS, MEMORY MANAGEMENT, AND THE BASICS OF FUNCTIONS.**
 
 ## Indexación y punteros
+
+### Indexación
+
+Considerando la siguiente declaración:
+
+~~~
+char word[10]="dump";
+~~~
+
+Hemos creado un vector de 10 elementos tipo char un hemos puesto la cadena dump en el vector. Eventualmente consumimos 5 caracteres del vector.
+
