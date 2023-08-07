@@ -1,8 +1,8 @@
 # **ADVANCED OPERATIONS ON ARRAYS AND POINTERS, MEMORY MANAGEMENT, AND THE BASICS OF FUNCTIONS.**
 
-## Indexación y punteros
+## Indexación de matrices y punteros
 
-### Indexación
+### Indexación de matrices
 
 Considerando la siguiente declaración:
 
