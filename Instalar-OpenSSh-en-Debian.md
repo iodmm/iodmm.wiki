@@ -21,13 +21,13 @@ $ip address
 - Instalar servidor OpenSsh
 
 ~~~
-sudo apt install openssh-server
+$sudo apt install openssh-server
 ~~~
 
 - Configurar OpenSsh server
 
 ~~~
-sudo vim /etc/ssh/sshd_config
+$sudo vim /etc/ssh/sshd_config
 ~~~
 
 
