@@ -254,33 +254,34 @@ George R. R. Martin es el autor de:    "Juego de tronos"
 
 Puesto que imprimir un texto por pantalla no parece nada del otro mundo y pronto nos vamos a aburrir de repetir la instrucción printf(), vamos a ver un par de propiedades que podemos añadir al texto que imprimimos para darle formato.
 
-Si queremos que el texto se imprima de un color diferente al que aparece por defecto (depende del entorno, en OnlineGDB es blanco), hay que añadir el siguiente código antes del texto:
+Si queremos que el texto se imprima de un **color** diferente al que aparece por defecto (depende del entorno, en OnlineGDB es blanco), hay que añadir el siguiente código antes del texto:
 
-Negro: \033[30m
-Rojo: \033[31m
-Verde: \033[32m
-Amarillo: \033[33m
-Azul: \033[34m
-Morado: \033[35m
-Turquesa: \033[36m
-Blanco: \033[37m
-En cuanto al estilo, encontramos:
+- Negro: \033[30m
+- Rojo: \033[31m
+- Verde: \033[32m
+- Amarillo: \033[33m
+- Azul: \033[34m
+- Morado: \033[35m
+- Turquesa: \033[36m
+- Blanco: \033[37m
 
-Negrita: \033[1m
-Cursiva: \033[3m
-Subrayado: \033[4m
-Tachado: \033[9m
-Es posible combinar color y estilo añadiendo ambos códigos al texto. Para volver al formato básico, escribimos \033[0m tras el último carácter.
+En cuanto al **estilo**, encontramos:
+
+- Negrita: \033[1m
+- Cursiva: \033[3m
+- Subrayado: \033[4m
+- Tachado: \033[9m
+
+Es posible combinar color y estilo añadiendo ambos códigos al texto. Para volver al formato básico, escribimos **\033[0m** tras el último carácter.
 
 Warning!¡ATENCIÓN! Ten en cuenta que, dependiendo del compilador, algunos de estos formatos pueden no funcionar.
-Haz la prueba
-0.0/1.0 punto (no calificado)
-3. ¿En qué colores se escribe el texto de este printf(): printf("\033[31m!Hola, \033[34mmundo!");?
 
-Verde y azul
+#### Haz la prueba
 
-Rojo y azul
+3. ¿En qué colores se escribe el texto de este printf(): printf("\033[31m!Hola, 
+\033[34mmundo!");?
 
-Verde y rojo
-sin responder
+- Verde y azul
+- **Rojo y azul**
+- Verde y rojo
 
