@@ -203,3 +203,24 @@ int main() {
 - Segmentation fault (core dumped)
 
 ### error: esto no es lo que esperaba
+
+#### error: this is not what I expected
+
+Como puedes imaginar, podemos ir más allá del clásico "¡Hola, mundo!" y mostrar otras cosas por pantalla con la función printf(). Por ejemplo, podríamos convertirnos en todos unos artistas y utilizar cinco printf() para dibujar una porción de pizza:
+
+Prueba este código:
+
+~~~
+#include <stdio.h>
+
+int main() {
+    printf(" // ºº--.._");
+    printf("||  (_)  _ º-._");
+    printf("||    _ (_)    º-..");
+    printf("||   (_)   __..-º");
+    printf(" \\__..--ºº");
+    return 0;
+}
+~~~
+
+
