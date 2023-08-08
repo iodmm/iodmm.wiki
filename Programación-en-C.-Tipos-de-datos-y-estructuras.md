@@ -6,6 +6,8 @@ Introducción a la programación en C: Tipos de datos y estructuras
 
 # Lectura y escritura de información
 
+## Introducción
+
 Transcripción de video
 Inicio de la transcripción. Saltar al final.
 ¿Estás listo para empezar a programar?
@@ -19,7 +21,7 @@ Fin de la transcripción. Saltar al inicio.
 Descargas y transcripciones
 Transcripciones
 
-## ¡Hola, mundo!
+### ¡Hola, mundo!
 
 [Este es el código en C](https://github.com/iodmm/iodmm/blob/main/LibEdx.c) de ese habitual mensaje:
 ~~~
@@ -35,15 +37,15 @@ En Wikipedia puedes ver cómo se escribe este "¡Hola, mundo!" en otros lenguaje
 - Ejemplos de implementación del «Hola mundo». (s.f.). En Wikipedia.
 - Siles, F. (16 Junio 2015). Diez lenguajes de programación para partirse la caja pero que funcionan (más o menos). Xataka. Actualizado 5 julio 2017.
 
-## Foro
+### Foro
 
 Si durante **este tema** te surge cualquier duda, no te queda algo claro sobre lo explicado o no entiendes algún ejercicio, ¡coméntalo en este foro! Y si no tienes ninguna, estate atento para ayudar a tus compañeros.
 
 Recuerda: mira los comentarios que ya se han hecho en el foro antes de crear un nuevo hilo, pues ¡es posible que tu duda ya se haya resuelto!
 
-# Escritura de información
+## Escritura de información
 
-## Video escritura de información
+### Video escritura de información
 
 Transcripción de video
 Inicio de la transcripción. Saltar al final.
@@ -73,9 +75,9 @@ que veremos a partir de ahora, los cuales se irán volviendo más complejos a me
 que vayamos aprendiendo más sobre C.
 Fin de la transcripción. Saltar al inicio
 
-## error: this is not what I expected
-
 ### error: this is not what I expected
+
+#### error: this is not what I expected
 
 Este es el código con el que hemos trabajado en el vídeo anterior:
 ~~~
@@ -95,7 +97,7 @@ Escríbelo desde cero y prueba a cambiar el contenido del printf() y a modificar
 - Cambia el return 0 por return 1.
 - Pon "Printf", con la P mayúscula.
 
-### Analizando errores
+#### Analizando errores
 0.0/5.0 puntos (no calificado)
 
 Warning!AVISO: Los mensajes pueden variar dependiendo del compilador que se utilice.
@@ -139,7 +141,7 @@ RUN FAILED o Program finished with exit code 1
 - **warning: implicit declaration of function ‘Printf’; did you mean ‘printf’? [-Wimplicit-function-declaration]**
 - RUN FAILED o Program finished with exit code 1
 
-## Analizando printf()
+### Analizando printf()
 
 Vamos a pararnos a introducir muy brevemente las funciones, que veremos en la tercera parte del programa. En concreto, vamos a conocer **printf()**, la primera con la que hemos trabajado.
 
@@ -149,7 +151,7 @@ En el vídeo anterior hemos hablado de la función **main()**, en la cual estamo
 
 **printf() permite escribir en pantalla**, y para utilizarla únicamente necesitamos saber de momento que el texto que queremos que aparezca se pone entrecomillado ("").
 
-### Profundiza en C
+#### Profundiza en C
 
 Warning!¡ATENCIÓN! No te asustes si no entiendes algo de lo que mencionamos en este cuadro, está orientado a quienes están un poco acostumbrados a trabajar con lenguajes de programación.
 
@@ -180,7 +182,7 @@ int main() {
 }
 ~~~
 
-### Analizando errores
+#### Analizando errores
 
 1. ¿Qué ocurre si se nos olvidan las comillas: printf(¡Hola, mundo!);?
 
@@ -200,4 +202,4 @@ int main() {
 - **error: expected ')' before 'mundo'**
 - Segmentation fault (core dumped)
 
-## error: esto no es lo que esperaba
+### error: esto no es lo que esperaba
