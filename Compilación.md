@@ -2,7 +2,7 @@
 
 ## Compilación
 
-**La traducción a la que nos referimos está hecha por un programa informático especializado llamado compilador**. El proceso de traducir de un lenguaje de alto nivel a un lenguaje de máquina se llama compilación.**
+**La traducción a la que nos referimos está hecha por un programa informático especializado llamado compilador. El proceso de traducir de un lenguaje de alto nivel a un lenguaje de máquina se llama compilación.**
 
 Ahora volvamos a temas más interesantes relacionados con el proceso de creación de un nuevo programa. Ya sabemos que la tarea principal es escribir un programa de acuerdo con las reglas del lenguaje de programación elegido. **Tal programa (que de hecho es solo texto) se llama código fuente, o simplemente fuente, mientras que el archivo que contiene la fuente se llama archivo fuente.**
 
