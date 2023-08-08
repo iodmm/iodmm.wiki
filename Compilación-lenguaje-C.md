@@ -16,13 +16,13 @@ Si el compilador no nota ningún error en su código fuente, el resultado de su 
 
 Debemos admitir que todo el proceso es en realidad un poco más complicado. Su código fuente puede ser completo y estar dividido entre varios o incluso docenas de archivos fuente. También puede suceder que el programa no haya sido escrito por usted solo, sino por un equipo, en cuyo caso la división de las fuentes en varios archivos es simplemente imprescindible. En tales casos, **la compilación se divide en dos fases: una compilación de su fuente, para traducirla a lenguaje de máquina, y una unión (o pegado) de su código ejecutable con el código ejecutable derivado de otros desarrolladores en un único y unificado**. producto. **La fase de “pegado” de los diferentes códigos ejecutables se conoce comúnmente como enlazado mientras que el programa que realiza el proceso se denomina enlazador.**
 
-Programación en C. Compilar ficheros.
+## Programación en C. Compilar ficheros.
 
 Cómo compilar un programa en C usando el compilador GNU (GCC)
 
 En este wikiHow, aprenderás a compilar un programa C a partir del código fuente usando el compilador GNU (GCC) para Linux y Minimalist Gnu (MiniGW) para Windows.
 
-Método 1. Usar GCC para Linux
+### Método 1. Usar GCC para Linux ###
 
 Abre una ventana de terminal en tu sistema Linux. El ícono suele ser una pantalla negra con algunos caracteres blancos. Por lo general, puedes encontrarla en el menú "Aplicaciones".
 
