@@ -52,7 +52,7 @@ Si quieres compilar varios programas a la vez con varios archivos del código fu
 
 Ejecuta el programa que acabes de compilar. Escribe *./[executable_name]*, reemplazando "[executable_name]" por el nombre del programa.
 
-Método 2. Usar MinGW para Windows
+### Método 2. Usar MinGW para Windows
 
 Descarga Minimalist GNU para Windows (MinGW). Esta es una versión fácil de instalar de GCC para Windows. Sigue estos pasos para descargar MinGW:[3]
 
