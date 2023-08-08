@@ -22,47 +22,50 @@ Cómo compilar un programa en C usando el compilador GNU (GCC)
 
 En este wikiHow, aprenderás a compilar un programa C a partir del código fuente usando el compilador GNU (GCC) para Linux y Minimalist Gnu (MiniGW) para Windows.
 
-### Método 1. Usar GCC para Linux ###
+### Método 1. Usar GCC para Linux
 
 Abre una ventana de terminal en tu sistema Linux. El ícono suele ser una pantalla negra con algunos caracteres blancos. Por lo general, puedes encontrarla en el menú "Aplicaciones".
 
 Instala GCC. En caso de que no tengas instalado GCC, puedes usar los siguientes comandos de Terminal para instalar GCC para Ubuntu y Debian.[1] En el caso de todas las demás versiones de Linux, consulta la documentación de tu distribución de Linux para enterarte de cómo obtener el paquete correcto:
 
-Escribe sudo apt update y presiona "Entrar" para actualizar la lista del paquete.
-Escribe sudo apt install build-essential y presiona "Entrar" para instalar los paquetes esenciales, entre ellos GCC, G++ y Make.
-Escribe sudo apt-get install manpages-dev y presiona "Entrar" para instalar las páginas del manual.
-
-Escribe gcc --version y presiona Entrar. Con esto, se verificará que GCC se haya instalado adecuadamente y obtendrás el número de la versión. En caso de que no se encuentre el comando, es probable que GCC no esté instalado.[2]
-
+~~~
+- Escribe *sudo apt update* y presiona "Entrar" para actualizar la lista del paquete.
+- Escribe *sudo apt install build-essential* y presiona "Entrar" para instalar los paquetes esenciales, entre ellos GCC, G++ y Make.
+- Escribe *sudo apt-get install manpages-dev* y presiona "Entrar" para instalar las páginas del manual.
+~~~
+~~~
+Escribe *gcc --version* y presiona Entrar. Con esto, se verificará que GCC se haya instalado adecuadamente y obtendrás el número de la versión. En caso de que no se encuentre el comando, es probable que GCC no esté instalado.[2]
+~~~
 En caso de que vayas a compilar un programa C++, utiliza "g++" y no "gcc".
 
 Dirígete al directorio en donde esté guardado el código fuente. Utiliza el comando cd para navegar a través de los directorios en el Terminal. Por ejemplo, en caso de que el código fuente se encuentre en tu carpeta "Documentos", escribirías cd /home/[username]/Documentos (en Ubuntu). Asimismo, puedes dirigirte al directorio "Documentos" si escribes cd ~/Documentos en el Terminal.
 
-Escribe gcc [program_name].c –o [executable_name] y presiona Entrar. Reemplaza "[program_name].c" por el nombre del archivo del código fuente y "[executable_name]" por el nombre de tu programa terminado. 
+Escribe *gcc [program_name].c –o [executable_name]* y presiona Entrar. Reemplaza "[program_name].c" por el nombre del archivo del código fuente y "[executable_name]" por el nombre de tu programa terminado. 
 
 Ahora, el programa se compilará.
 
-En caso de que observes errores y quieras ver mayor información al respecto, usa gcc -Wall -o errorlog file1.c. Luego, visualiza el archivo "errorlog" en el directorio actual usando cat errorlog.
+En caso de que observes errores y quieras ver mayor información al respecto, usa *gcc -Wall -o errorlog file1.c*. Luego, visualiza el archivo "errorlog" en el directorio actual usando cat errorlog.
 
-Si quieres compilar un programa a partir de varios archivos del código fuente, utiliza gcc -o outputfile file1.c file2.c file3.c.
+Si quieres compilar un programa a partir de varios archivos del código fuente, utiliza *gcc -o outputfile file1.c file2.c file3.c.*
 
-Si quieres compilar varios programas a la vez con varios archivos del código fuente, utiliza gcc -c file1.c file2.c file3.c.
+Si quieres compilar varios programas a la vez con varios archivos del código fuente, utiliza *gcc -c file1.c file2.c file3.c.*
 
-Ejecuta el programa que acabes de compilar. Escribe ./[executable_name], reemplazando "[executable_name]" por el nombre del programa.
+Ejecuta el programa que acabes de compilar. Escribe *./[executable_name]*, reemplazando "[executable_name]" por el nombre del programa.
 
 Método 2. Usar MinGW para Windows
 
 Descarga Minimalist GNU para Windows (MinGW). Esta es una versión fácil de instalar de GCC para Windows. Sigue estos pasos para descargar MinGW:[3]
 
-Dirígete aquí en un navegador web.
-Haz clic en el botón verde que diga Descargar.
-Espera a que el instalador se descargue de manera automática.
+- Dirígete aquí en un navegador web.
+- Haz clic en el botón verde que diga Descargar.
+- Espera a que el instalador se descargue de manera automática.
 
 Instala MinGW. Sigue estos pasos para instalar MinGW:
 
-Haz doble clic en mingw-get-setup.exe en la carpeta "Descargas" o el navegador web.
-Haz clic en Instalar.
-Haz clic en Continuar. ChoKolate#10
+- Haz doble clic en mingw-get-setup.exe en la carpeta "Descargas" o el navegador web.
+- Haz clic en Instalar.
+- Haz clic en Continuar.
+
 MinGW recomienda el uso de la carpeta de instalación por defecto (C:\MinGW). En caso de que debas cambiar la carpeta, evita usar una carpeta cuyo nombre tenga espacios (por ejemplo, "Archivos de programa").
 
 Selecciona los compiladores que quieras instalar. Debes elegir por lo menos la Configuración básica en el panel izquierdo y luego marcar los recuadros junto a todos los compiladores que figuren en el panel principal derecho. Los usuarios más avanzados pueden elegir Todos los paquetes y seleccionar compiladores adicionales.
@@ -71,31 +74,31 @@ Haz clic derecho en cada paquete y haz clic en Marcar para instalación. En la c
 
 Instala los paquetes seleccionados. Es posible que a tu computadora le tome varios minutos instalar todos los paquetes. Sigue estos pasos para instalar los paquetes que hayas marcado para instalar:
 
-Haz clic en el menú Instalación en la esquina superior izquierda.
-Haz clic en Aplicar cambios.
-Haz clic en Aplicar.
-Haz clic en Cerrar cuando termine la instalación.
+- Haz clic en el menú Instalación en la esquina superior izquierda.
+- Haz clic en Aplicar cambios.
+- Haz clic en Aplicar.
+- Haz clic en Cerrar cuando termine la instalación.
 
 Añade la ruta a MinGW a las variables de entorno del sistema. Sigue estos pasos para añadir la ruta a MinGW a las variables de entorno del sistema:
 
-Escribe entorno en la barra de búsqueda junto al menú de inicio.
-Haz clic en Editar las variables de entorno del sistema en los resultados de la búsqueda.
-Haz clic en Variables de entorno.
-Selecciona la variable PATH.
-Haz clic en Editar debajo del recuadro superior (debajo de "Variables de usuario")
-Haz clic en Nuevo.
-Escribe C:\MinGW\bin en el espacio nuevo. Ten en cuenta que, en caso de que hayas instalado MinGW en un directorio distinto, escribe C:\ruta-a-ese-directorio\bin.
-Haz clic en Aceptar y luego nuevamente en Aceptar. Haz clic en el botón Aceptar restante para cerrar la ventana.
+- Escribe entorno en la barra de búsqueda junto al menú de inicio.
+- Haz clic en Editar las variables de entorno del sistema en los resultados de la búsqueda.
+- Haz clic en Variables de entorno.
+- Selecciona la variable PATH.
+- Haz clic en Editar debajo del recuadro superior (debajo de "Variables de usuario")
+- Haz clic en Nuevo.
+- Escribe *C:\MinGW\bin* en el espacio nuevo. Ten en cuenta que, en caso de que hayas instalado MinGW en un directorio distinto, escribe *C:\ruta-a-ese-directorio\bin.*
+- Haz clic en Aceptar y luego nuevamente en Aceptar. Haz clic en el botón Aceptar restante para cerrar la ventana.
 
 Abre la consola de comandos como administrador. Debes haber iniciado sesión a una cuenta de Windows con privilegios administrativos para poder abrir la consola de comandos como administrador. Sigue estos pasos para abrir la consola de comandos como administrador:
 
-Escribe cmd en la barra de búsqueda junto al menú de inicio.
-Haz clic derecho en Command Prompt en los resultados de la búsqueda y luego selecciona Ejecutar como administrador.
-Haz clic en Sí para permitir los cambios.
+- Escribe *cmd* en la barra de búsqueda junto al menú de inicio.
+- Haz clic derecho en Command Prompt en los resultados de la búsqueda y luego selecciona Ejecutar como administrador.
+- Haz clic en Sí para permitir los cambios.
 
-Dirígete a la carpeta en donde esté guardado el código fuente. Por ejemplo, en caso de que el archivo del código fuente llamado "helloworld.c" esté ubicado en "C:\Source\Programas", escribe cd C:\Fuente\Programas
+Dirígete a la carpeta en donde esté guardado el código fuente. Por ejemplo, en caso de que el archivo del código fuente llamado "helloworld.c" esté ubicado en "C:\Source\Programas", escribe *cd C:\Fuente\Programas*
 
-Escribe gcc c –o [program_name].exe [program_name].c y presiona Entrar. Reemplaza "[program_name]" por el nombre del código fuente y aplicación. Después de que se haya compilado el programa, regresarás a la consola de comandos sin errores.[4]
+Escribe *gcc c –o [program_name].exe [program_name].c* y presiona Entrar. Reemplaza "[program_name]" por el nombre del código fuente y aplicación. Después de que se haya compilado el programa, regresarás a la consola de comandos sin errores.[4]
 
 Los errores de codificación que surjan deben corregirse antes de que se compile el programa.
 
@@ -106,6 +109,6 @@ En caso de que obtengas un mensaje de error de "Acceso denegado" o "Permiso dene
 Consejos
 
 Si desarrollas el código con una marca "-g", esto producirá información de depuración que el programa depurador correspondiente, GDB, puede usar para que la depuración funcione mejor.
-Puedes crear Makefiles para facilitarte más la compilación de programas grandes.
+**Puedes crear Makefiles para facilitarte más la compilación de programas grandes.**
 En caso de que uses mucho las optimizaciones, debes tener en cuenta que, para optimizar la velocidad, podrías tener que sacrificar el tamaño y a veces la precisión, y viceversa.
 Al compilar un programa C++, utiliza G++ igual como usarías GCC. No olvides que los archivos C++ tienen la extensión .cpp y no .c.
