@@ -2,7 +2,7 @@
 
 Introducción a la programación en C: Tipos de datos y estructuras
 
-# Introducción
+# Información inicial
 
 ## Lectura y escritura de información
 
