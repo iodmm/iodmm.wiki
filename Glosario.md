@@ -1,6 +1,6 @@
 # **A**
 - AMENAZA
-  -Acción o acontecimiento que puede atentar contra la seguridad.
+  - Acción o acontecimiento que puede atentar contra la seguridad.
 
 - ANÁLISIS DE IMPACTO
   - Análisis formal o informal destinado a conocer el impacto producido por la interrupción de una función de negocio en función del tiempo. El análisis de impacto identifica las pérdidas económicas o los impactos intangibles.
